@@ -7,9 +7,9 @@ In the root directory of Lipan, use the following command:
      python manage.py createsuperuser
 
 From there, complete the prompts for the following data:
-*admin username
-*admin password
-*admin email address 
+* admin username
+* admin password
+* admin email address 
 
 Once this is completed, you can simply go to http://<root directory>/admin/ to access Lipan's admin features.
 
