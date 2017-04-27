@@ -8,7 +8,15 @@ abc
 
 ## Installation Guide ##
 
-abc
+**Note: use of Lipan requires Python. Make sure to install it first before loading Lipan.**
+
+* Download Lipan into the directory of your choice.
+* Open a console in your operating system, and navigate to the root directory of Lipan.
+* Run the following command:
+
+`python manage.py runserver --noreload`
+
+* Once the server is running, go to localhost:8000 to access the Lipan interface.
 
 ## Utilization ##
 
