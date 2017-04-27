@@ -8,7 +8,7 @@ abc
 
 ## Installation Guide ##
 
-**Note: use of Lipan requires Python. Make sure to install it first before loading Lipan.**
+**Note: use of Lipan requires Python 3.6.1 or later. Make sure to install it first before loading Lipan. Go to the official Python page now to download: https://www.python.org/downloads/**
 
 * Download Lipan into the directory of your choice.
 * Open a console in your operating system, and navigate to the root directory of Lipan.
