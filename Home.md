@@ -10,6 +10,10 @@ abc
 
 **Note: use of Lipan requires Python 3.6.1 or later. Make sure to install it first before loading Lipan. Go to the official Python page now to download: https://www.python.org/downloads/**
 
+**Once Python is installed, install the Django framework. 
+* Windows users: https://docs.djangoproject.com/en/1.11/howto/windows/
+* Linux users: https://docs.djangoproject.com/en/1.11/topics/install/
+
 * Download Lipan into the directory of your choice.
 * Open a console in your operating system, and navigate to the root directory of Lipan.
 * Run the following command:
