@@ -26,7 +26,7 @@ abc
 
 `python manage.py runserver --noreload`
 
-* Once the server is running, go to localhost:8000 to access the Lipan interface.
+* Once the server is running, go to localhost:8000 in your web browser to access the Lipan interface.
 
 ***
 
