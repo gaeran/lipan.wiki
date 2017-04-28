@@ -11,7 +11,7 @@ From there, complete the prompts for the following data:
 * admin password
 * admin email address 
 
-Once this is completed, you can simply go to http://<root directory>/admin/ to access Lipan's admin features.
+Once this is completed, you can simply go to http://_address_/admin/ to access Lipan's admin features. _address_ will either be your machine's localhost, or the url in which Lipan is installed.
 
 For additional guidance, please refer to:
 https://tutorial.djangogirls.org/en/django_admin/
