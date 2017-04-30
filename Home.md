@@ -12,11 +12,11 @@ Lipan is a proof-of-concept web-based GUI whose focus is to offer network securi
 
 ## Installation Guide ##
 
-**Note: Lipan is built in Django and thus requires Python 3.6.1 or later. Make sure to install it first before loading Lipan. Go to the official Python page now to download: https://www.python.org/downloads/**
+Use of Lipan requires the installation of the following dependencies. Follow these links to install these to your machine before installing Lipan:
+* Python 3.6.1 or later - https://www.python.org/downloads/
+* Django Framework - https://docs.djangoproject.com/en/1.11/topics/install/
+* AdminLTE2 0.1.6: open a console and navigate to your Lipan install directory. type `pip install django-adminlte2`
 
-**Once Python is installed, install the Django framework.** 
-* Windows users: https://docs.djangoproject.com/en/1.11/howto/windows/
-* Linux users: https://docs.djangoproject.com/en/1.11/topics/install/
 
 ### Lipan-specific install instructions
 
